@@ -42,3 +42,9 @@ All notable changes to this project are documented here, following the
   from a branch GitHub would commit a `CNAME` file. The deploy job runs only for `main` and refuses
   to deploy until the custom domain is pal1.201284.xyz, so no deployment lands on the account's own
   Pages address.
+
+### Changed
+
+- `AGENTS.md` names the identity commits and tags use, nunchuk's GitHub noreply address, set in
+  this clone's `.git/config`: without it a commit would carry the machine's global identity, a work
+  address, into the public history.

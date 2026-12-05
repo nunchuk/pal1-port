@@ -17,6 +17,8 @@ Softstar 1995), in `site/`: plain HTML and CSS in a Windows 95/98-era look, with
   scripts, analytics or tracking (each page's Content-Security-Policy enforces it).
 - `.github/workflows/pages.yml` publishes `site/` to https://pal1.201284.xyz on each push to `main`
   or when run by hand, and nothing else of the repository.
+- Commits and tags use `nunchuk <16042528+nunchuk@users.noreply.github.com>` (set in this clone's
+  `.git/config`).
 
 ## Working principles (from Andrej Karpathy's notes on common LLM coding mistakes)
 
