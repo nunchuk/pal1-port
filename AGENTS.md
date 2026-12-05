@@ -8,7 +8,13 @@ the tool's own entry file.
 
 ## Project
 
-<!-- TODO: one or two paragraphs on what this project is, its stack, and how to run it. -->
+The repository of 仙劍奇俠傳粉絲站, a fan site of 仙劍奇俠傳 (The Legend of Sword and Fairy,
+Softstar 1995), in `site/`: plain HTML and CSS in a Windows 95/98-era look, with no build step.
+
+- Text is English; Chinese words are Traditional Chinese. The exception is the website in `site/`:
+  its pages are Traditional Chinese only.
+- The site links to no other website but this repository and loads nothing from other sites: no
+  scripts, analytics or tracking (each page's Content-Security-Policy enforces it).
 
 ## Working principles (from Andrej Karpathy's notes on common LLM coding mistakes)
 
