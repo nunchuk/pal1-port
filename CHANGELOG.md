@@ -36,3 +36,9 @@ All notable changes to this project are documented here, following the
   The Steam icon is the favicon; Steam serves it only at 32 px, so the apple-touch icon is the 仙 of
   the Steam logo on the icon's pink. `.gitignore` also ignores `._*`, so a macOS AppleDouble file
   (which would match `site/*.png`) can't be committed by accident.
+- `.github/workflows/pages.yml`: each push to `main`, or a run started by hand, publishes `site/` to
+  GitHub Pages with GitHub Actions. Only `site/` is published, so nothing else of the repository is
+  on the site. A site published by a workflow also gets its custom domain without a commit, where
+  from a branch GitHub would commit a `CNAME` file. The deploy job runs only for `main` and refuses
+  to deploy until the custom domain is pal1.201284.xyz, so no deployment lands on the account's own
+  Pages address.
