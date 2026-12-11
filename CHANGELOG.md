@@ -70,6 +70,10 @@ All notable changes to this project are documented here, following the
 - The website writes the synth's name OpenGS, without the space (the user's request).
 - 遊戲畫面 no longer shows the port (the user's request): the page is again the Steam store's eight
   screenshots; the port's three are in the README only.
+- `.github/workflows/pages.yml` publishes `site/` alone again, as before 1.0.1 (the user's
+  request): since 遊戲畫面 dropped the port's screenshots, no page uses `media/`, which the README
+  alone now shows. `.gitignore` no longer ignores `_site/`, and AGENTS.md describes the workflow
+  as before.
 - 下載 holds one window per edition (the user's suggestion), DOS beside Windows 95 (one above the
   other below 600 px), in place of four windows two by two: each opens with the edition's app icon
   and name, then its Mac and its iPad and iPhone file one above the other, split by an etched rule,

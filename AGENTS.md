@@ -19,8 +19,8 @@ for each edition of the game data (DOS, and the Taiwan Windows 95 CD).
 - The site links to no other website but this repository, Open GS's repository and the two install
   tools on 下載 (Sideloadly, AltStore), and loads nothing from other sites: no
   scripts, analytics or tracking (each page's Content-Security-Policy enforces it).
-- `.github/workflows/pages.yml` publishes the website to https://pal1.201284.xyz on each push to
-  `main` or when run by hand: `site/`'s files at the root, `media/` beside them, and nothing else.
+- `.github/workflows/pages.yml` publishes `site/` to https://pal1.201284.xyz on each push to `main`
+  or when run by hand, and nothing else of the repository.
 - Commits and tags use `nunchuk <16042528+nunchuk@users.noreply.github.com>` (set in this clone's
   `.git/config`).
 
