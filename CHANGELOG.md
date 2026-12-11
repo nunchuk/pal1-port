@@ -60,6 +60,22 @@ All notable changes to this project are documented here, following the
   `media/` copied beside them, as rich4-port's does with its `media/`, so the README and the website
   share one copy of the port's screenshots. Nothing else of the repository is published.
   `.gitignore` ignores `_site/`, a locally assembled site.
+- 下載's 選哪一版 says the Windows 95 edition is 98柔情篇 in Traditional Chinese (the user's
+  request): Steam sells it under 98柔情篇, the name of its Simplified Chinese release, so a player
+  may know it only by that name; 版本 records that the two have the same content.
+- 首頁's section on the port no longer names the engine's project (the user's request), in its
+  introduction or in 原版與移植版.
+- 首頁 drops its 站內導覽 (the user's request), the list of the other pages that the navigation bar
+  already links to; the `.entries` styles, used only there, go with it.
+- The website writes the synth's name OpenGS, without the space (the user's request).
+- 遊戲畫面 no longer shows the port (the user's request): the page is again the Steam store's eight
+  screenshots; the port's three are in the README only.
+- 下載 holds one window per edition (the user's suggestion), DOS beside Windows 95 (one above the
+  other below 600 px), in place of four windows two by two: each opens with the edition's app icon
+  and name, then its Mac and its iPad and iPhone file one above the other, split by an etched rule,
+  each with its details and a 下載 button. The icons, `icon-dos.png` and `icon-win95.png`, are the
+  Mac apps' own at 192 px, shown at 96, written without text chunks.
+- 下載's opening line no longer starts 「1.0.1 版。」 (the user's request).
 - `AGENTS.md` describes the repository as the port's release repository, like rich4-port's, which
   also holds the fan site: the README with its media, the changelog, the license and the website, a
   tag with release notes and packages per release, and no source code.
