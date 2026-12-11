@@ -44,6 +44,10 @@ All notable changes to this project are documented here, following the
 - `AGENTS.md` names the identity commits and tags use, nunchuk's GitHub noreply address, set in
   this clone's `.git/config`: without it a commit would carry the machine's global identity, a work
   address, into the public history.
+- `.github/workflows/pages.yml` assembles the site before uploading it: `site/`'s files with
+  `media/` copied beside them, as rich4-port's does with its `media/`, so the README and the website
+  share one copy of the port's screenshots. Nothing else of the repository is published.
+  `.gitignore` ignores `_site/`, a locally assembled site.
 - `AGENTS.md` describes the repository as the port's release repository, like rich4-port's, which
   also holds the fan site: the README with its media, the changelog, the license and the website, a
   tag with release notes and packages per release, and no source code.

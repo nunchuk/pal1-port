@@ -12,3 +12,6 @@ __pycache__/
 
 # The README images' sources and captures (kept locally only)
 media/originals/
+
+# A locally assembled website (the Pages workflow assembles its own)
+_site/
