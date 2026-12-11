@@ -8,12 +8,11 @@ A native port of *仙劍奇俠傳* (The Legend of Sword and Fairy, 大宇資訊 
 iPadOS, and iOS.
 
 It is not an emulator. The game runs on an open-source reimplementation of the original program,
-written with SDL, that reads the original game data, built here as a
-native Apple silicon app for the Mac and as an app for iPad and iPhone with touch controls. Each
-edition of the game data is its own app: the DOS edition of 1995, and the Windows 95 edition of the
-1997 Taiwan CD, whose MIDI music plays through
-[Open GS](https://github.com/nunchuk/open-gs-wavetable-synth), a reimplementation of the Microsoft GS
-Wavetable Synth built into Windows, with Windows' own sound bank.
+written with SDL, that reads the original game data, built here as a native Apple silicon app for the
+Mac and as an app for iPad and iPhone with touch controls. Each edition of the game data is its own
+app: the DOS edition of 1995, and the Windows 95 edition of the 1997 Taiwan CD, whose MIDI music plays
+through [OpenGS](https://github.com/nunchuk/open-gs-wavetable-synth), a reimplementation of the
+Microsoft GS Wavetable Synth built into Windows, with Windows' own sound bank.
 
 Website: [pal1.201284.xyz](https://pal1.201284.xyz)
 
@@ -80,11 +79,11 @@ magic.
 
 ## Music
 
-The Windows 95 edition's 86 MIDI files play through Open GS with `gm.dls`, the Roland GS sound set of
-Windows. Open GS renders the Microsoft GS Wavetable Synth's output exactly: 52 recordings of the synth
+The Windows 95 edition's 86 MIDI files play through OpenGS with `gm.dls`, the Roland GS sound set of
+Windows. OpenGS renders the Microsoft GS Wavetable Synth's output exactly: 52 recordings of the synth
 on Windows, 64.0 million sample frames, replayed with 0 differing samples. Those recordings are of
 another game's music; this game's files have not been recorded on Windows. 79 of the files select
-instrument banks that `gm.dls` does not have; reproducing the synth's instrument lookup, Open GS then
+instrument banks that `gm.dls` does not have; reproducing the synth's instrument lookup, OpenGS then
 plays no melodic note on those channels (the title music kept only its drums), so the port plays them
 with the bank's main instrument, as a GS sound module falls back to it.
 
@@ -96,7 +95,7 @@ The DOS edition's music is FM synthesis, played through an emulation of the soun
 | --- | --- | --- |
 | Touch | Each app driven by touch on iPad and iPhone simulators: start to the title, a new game's first dialogue, the menu and a save, both landscape orientations | 16 tests (4 for each app on each device) |
 | Movies | The ending movie, which used to stop 1.6 s early, played to the end | 2,294 of 2,294 frames |
-| Music | The Windows 95 edition's MIDI player against Open GS's own renderer, on the same files | The same samples; fades within 1 LSB |
+| Music | The Windows 95 edition's MIDI player against OpenGS's own renderer, on the same files | The same samples; fades within 1 LSB |
 | Packages | Each Mac app started from its mounted DMG | DOS: FM music from 3 s; Windows 95: MIDI from 1 s |
 
 ## Manual
@@ -106,8 +105,7 @@ The Windows 95 edition's manual: [仙劍奇俠傳說明書.pdf](site/仙劍奇�
 ## Credits
 
 - 仙劍奇俠傳 by 大宇資訊 (Softstar), 1995.
-- [SDL](https://www.libsdl.org/) 3, under the zlib license.
-- [Open GS](https://github.com/nunchuk/open-gs-wavetable-synth), under the MIT license.
+- [OpenGS](https://github.com/nunchuk/open-gs-wavetable-synth), under the MIT license.
 
 <p align="center">
   <img src="site/box-art.jpg" alt="仙劍奇俠傳 box art" width="300">

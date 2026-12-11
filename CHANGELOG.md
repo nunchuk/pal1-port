@@ -49,7 +49,7 @@ All notable changes to this project are documented here, following the
   guide's first entry is 下載. 遊戲畫面 opens with the port on a Mac, an iPad and an iPhone (the
   README's three images) before the Steam store's eight; 版本 ends with the port; 玩法's 操作 gains the port's keys, controller and touch buttons. Every page's
   navigation gets a ninth button, 下載, after 首頁: one row of nine down to 720 px, three rows of three
-  below. The site now also links to Open GS's repository and the two install tools.
+  below. The site now also links to OpenGS's repository and the two install tools.
 
 ### Changed
 
@@ -63,11 +63,13 @@ All notable changes to this project are documented here, following the
 - 下載's 選哪一版 says the Windows 95 edition is 98柔情篇 in Traditional Chinese (the user's
   request): Steam sells it under 98柔情篇, the name of its Simplified Chinese release, so a player
   may know it only by that name; 版本 records that the two have the same content.
-- 首頁's section on the port no longer names the engine's project (the user's request), in its
-  introduction or in 原版與移植版.
+- The README, the website, AGENTS.md and this changelog no longer name the engine's project (the
+  user's request): on 首頁, in the port's introduction and in 原版與移植版; on 版本, in the port's
+  section and in two remarks on other editions (the iOS edition of 2013, Steam's PAL2019); in the
+  README, in its introduction, music, tests and credits. OpenGS is written without the space
+  throughout.
 - 首頁 drops its 站內導覽 (the user's request), the list of the other pages that the navigation bar
   already links to; the `.entries` styles, used only there, go with it.
-- The website writes the synth's name OpenGS, without the space (the user's request).
 - 遊戲畫面 no longer shows the port (the user's request): the page is again the Steam store's eight
   screenshots; the port's three are in the README only.
 - `.github/workflows/pages.yml` publishes `site/` alone again, as before 1.0.1 (the user's
@@ -80,6 +82,7 @@ All notable changes to this project are documented here, following the
   each with its details and a 下載 button. The icons, `icon-dos.png` and `icon-win95.png`, are the
   Mac apps' own at 192 px, shown at 96, written without text chunks.
 - 下載's opening line no longer starts 「1.0.1 版。」 (the user's request).
+- The README's credits list only the game and OpenGS (the user's request).
 - `AGENTS.md` describes the repository as the port's release repository, like rich4-port's, which
   also holds the fan site: the README with its media, the changelog, the license and the website, a
   tag with release notes and packages per release, and no source code.
@@ -98,9 +101,9 @@ not published.)
   program that reads the original game data, here with the data inside each app; settings and saves
   are kept in `~/Library/Application Support/` on the Mac and in the app's own folder on iPad and
   iPhone.
-- The Windows 95 edition's MIDI music through Open GS, a reimplementation of the Microsoft GS
+- The Windows 95 edition's MIDI music through OpenGS, a reimplementation of the Microsoft GS
   Wavetable Synth, with Windows' `gm.dls`. 79 of its 86 files select banks `gm.dls` does not have,
-  where Open GS, reproducing the synth's instrument lookup, plays no melodic note; the port plays the
+  where OpenGS, reproducing the synth's instrument lookup, plays no melodic note; the port plays the
   bank's main instrument instead, as a GS module falls back to it.
 - Touch controls for iPad and iPhone: a D-pad and four buttons on the lower half of the
   picture.
