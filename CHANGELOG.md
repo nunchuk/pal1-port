@@ -87,6 +87,17 @@ All notable changes to this project are documented here, following the
   also holds the fan site: the README with its media, the changelog, the license and the website, a
   tag with release notes and packages per release, and no source code.
 
+## [1.0.2] - 2026-12-11
+
+The same game as 1.0.1, whose release was withdrawn the day it came out: its packages named the
+engine's project.
+
+### Changed
+
+- The DMG's 請先讀我.txt and nfo no longer name the engine's project and write OpenGS without the
+  space, and the Mac app's icon file is `AppIcon.icns`. The README, 下載 and the home page's button
+  and news give the 1.0.2 packages, with their sizes and SHA-256.
+
 ## [1.0.1] - 2026-12-11
 
 The first release: 仙劍奇俠傳 on macOS and iPadOS/iOS. (1.0.0 was a private build of the same game,

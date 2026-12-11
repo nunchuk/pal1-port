@@ -18,14 +18,14 @@ Website: [pal1.201284.xyz](https://pal1.201284.xyz)
 
 ## Download
 
-Version 1.0.1, from [its release](https://github.com/nunchuk/pal1-port/releases/tag/v1.0.1):
+Version 1.0.2, from [its release](https://github.com/nunchuk/pal1-port/releases/tag/v1.0.2):
 
 | File | For | Size | SHA-256 |
 | --- | --- | --- | --- |
-| [Pal1-port-1.0.1-DOS-macOS-arm64.dmg](https://github.com/nunchuk/pal1-port/releases/download/v1.0.1/Pal1-port-1.0.1-DOS-macOS-arm64.dmg) | Mac with Apple silicon, macOS 14 or later; DOS edition | 24 MB | `b8e1cdfb0123a76ec4a44fa5e8414f179abd69e2fccf0aebb5d8f51e2ae5b917` |
-| [Pal1-port-1.0.1-Win95-macOS-arm64.dmg](https://github.com/nunchuk/pal1-port/releases/download/v1.0.1/Pal1-port-1.0.1-Win95-macOS-arm64.dmg) | Mac with Apple silicon, macOS 14 or later; Windows 95 edition | 121 MB | `d68180e0370123639c0c9f7a8b34eaf9491f9f04e948ffa719254568df913504` |
-| [Pal1-port-1.0.1-DOS-iOS.ipa](https://github.com/nunchuk/pal1-port/releases/download/v1.0.1/Pal1-port-1.0.1-DOS-iOS.ipa) | iPad and iPhone, iPadOS and iOS 15 or later; DOS edition | 28 MB | `a466f063972d206bab0f33d77129007855bb3568b2e549bfcc08b0ab5599a97a` |
-| [Pal1-port-1.0.1-Win95-iOS.ipa](https://github.com/nunchuk/pal1-port/releases/download/v1.0.1/Pal1-port-1.0.1-Win95-iOS.ipa) | iPad and iPhone, iPadOS and iOS 15 or later; Windows 95 edition | 153 MB | `2c0c2644a2d390a0f32ea4c17d292d5bd066a9e3e5146265551ce98252af2c01` |
+| [Pal1-port-1.0.2-DOS-macOS-arm64.dmg](https://github.com/nunchuk/pal1-port/releases/download/v1.0.2/Pal1-port-1.0.2-DOS-macOS-arm64.dmg) | Mac with Apple silicon, macOS 14 or later; DOS edition | 24 MB | `ce04fa2d21e51ccb7b21b311a579a8e8e1ba050672897d33e869f2e48c2f20a8` |
+| [Pal1-port-1.0.2-Win95-macOS-arm64.dmg](https://github.com/nunchuk/pal1-port/releases/download/v1.0.2/Pal1-port-1.0.2-Win95-macOS-arm64.dmg) | Mac with Apple silicon, macOS 14 or later; Windows 95 edition | 120 MB | `0bd044e3dc0f1b3147fe728be8c070b4de5b835873694f9cce59882624351bba` |
+| [Pal1-port-1.0.2-DOS-iOS.ipa](https://github.com/nunchuk/pal1-port/releases/download/v1.0.2/Pal1-port-1.0.2-DOS-iOS.ipa) | iPad and iPhone, iPadOS and iOS 15 or later; DOS edition | 28 MB | `617753867519887b8569113e561c61318ef1a8f95a920b9dd1dcfaaaf0d2db8f` |
+| [Pal1-port-1.0.2-Win95-iOS.ipa](https://github.com/nunchuk/pal1-port/releases/download/v1.0.2/Pal1-port-1.0.2-Win95-iOS.ipa) | iPad and iPhone, iPadOS and iOS 15 or later; Windows 95 edition | 153 MB | `1184f832dd0a7324b4e3ffbda24cc8f6f81dc847f09adc3eb8a3a1f4ca6578e7` |
 
 On a Mac, open the DMG and follow its 請先讀我.txt:
 
@@ -40,7 +40,7 @@ On iPad and iPhone, install the IPA with [Sideloadly](https://sideloadly.io/) or
 app shows.
 
 To check a download, run `shasum -a 256` on it in Terminal and compare the output with the table, for
-example `shasum -a 256 ~/Downloads/Pal1-port-1.0.1-DOS-macOS-arm64.dmg`.
+example `shasum -a 256 ~/Downloads/Pal1-port-1.0.2-DOS-macOS-arm64.dmg`.
 
 ## Which edition
 
