@@ -38,6 +38,18 @@ All notable changes to this project are documented here, following the
   from a branch GitHub would commit a `CNAME` file. The deploy job runs only for `main` and refuses
   to deploy until the custom domain is pal1.201284.xyz, so no deployment lands on the account's own
   Pages address.
+- The port on the website, translated from the README: a page 下載, with each of 1.0.1's four
+  files in a Windows 98 file-properties dialog, two by two (Mac above iPad and iPhone, DOS left of
+  Windows 95), with what it runs on, its type, size and SHA-256 and a 下載 button linked to the file on
+  the v1.0.1 release (not `releases/latest`, since the names carry the version and the hashes are that
+  version's), then which edition to choose, the install steps (the Mac steps of the DMG's 請先讀我.txt,
+  Sideloadly or AltStore for the IPA) and the command that checks a download. The home page keeps its
+  title and the original first, as the user chose: after the poem, a section 蘋果原生移植版 introduces
+  the port, with a 下載 1.0.1 button, the site's news and the original beside the port, and the
+  guide's first entry is 下載. 遊戲畫面 opens with the port on a Mac, an iPad and an iPhone (the
+  README's three images) before the Steam store's eight; 版本 ends with the port; 玩法's 操作 gains the port's keys, controller and touch buttons. Every page's
+  navigation gets a ninth button, 下載, after 首頁: one row of nine down to 720 px, three rows of three
+  below. The site now also links to Open GS's repository and the two install tools.
 
 ### Changed
 
