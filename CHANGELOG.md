@@ -7,10 +7,6 @@ All notable changes to this project are documented here, following the
 
 ### Added
 
-- Initial template scaffolding: `AGENTS.md` as the single rule source, `CLAUDE.md`
-  importing it, and a Kiro agent loading it as a resource.
-- `README.md` explaining the layout and how each tool loads `AGENTS.md`, since a
-  template repo's landing page is the only place users learn how to adopt it.
 - The website 仙劍奇俠傳粉絲站 in `site/`, a fan site of 仙劍奇俠傳 (Softstar, 1995) built like
   rich4-port's 大富翁4粉絲站: a home page and seven pages, 故事, 人物, 玩法, 遊戲畫面, 版本, 說明書
   and 關於本作, in Traditional Chinese, the game's own language. There is no port to show yet, so the
@@ -48,3 +44,34 @@ All notable changes to this project are documented here, following the
 - `AGENTS.md` names the identity commits and tags use, nunchuk's GitHub noreply address, set in
   this clone's `.git/config`: without it a commit would carry the machine's global identity, a work
   address, into the public history.
+- `AGENTS.md` describes the repository as the port's release repository, like rich4-port's, which
+  also holds the fan site: the README with its media, the changelog, the license and the website, a
+  tag with release notes and packages per release, and no source code.
+
+## [1.0.1] - 2026-12-11
+
+The first release: 仙劍奇俠傳 on macOS and iPadOS/iOS. (1.0.0 was a private build of the same game,
+not published.)
+
+### Added
+
+- One app per edition of the game data, as their saves differ: the DOS edition of 1995 and the
+  Windows 95 edition of the 1997 Taiwan CD, for the Mac (Apple silicon, macOS 14 or later, ad hoc
+  signed) and for iPad and iPhone (iPadOS and iOS 15 or later, landscape, unsigned, to sign with
+  Sideloadly or AltStore). The game runs on an open-source reimplementation of the original
+  program that reads the original game data, here with the data inside each app; settings and saves
+  are kept in `~/Library/Application Support/` on the Mac and in the app's own folder on iPad and
+  iPhone.
+- The Windows 95 edition's MIDI music through Open GS, a reimplementation of the Microsoft GS
+  Wavetable Synth, with Windows' `gm.dls`. 79 of its 86 files select banks `gm.dls` does not have,
+  where Open GS, reproducing the synth's instrument lookup, plays no melodic note; the port plays the
+  bank's main instrument instead, as a GS module falls back to it.
+- Touch controls for iPad and iPhone: a D-pad and four buttons on the lower half of the
+  picture.
+- The ending movie plays to its end: the movie reader lost its place 1.6 s before the end of
+  the Windows 95 edition's `5.AVI` and stopped there.
+- The README, in place of the template's, with the four packages, the install steps, the screenshots
+  (`media/`: a frame of the Mac app in a drawn Mac window, and the iOS app on the iPad and iPhone
+  simulators in plain bezels, PNGs without text chunks), the controls, the music, the tests, the
+  manual and the credits; the GPL-3.0 as `LICENSE`. `.gitignore` ignores
+  `media/originals/`, the images' sources.

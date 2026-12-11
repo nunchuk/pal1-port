@@ -8,11 +8,14 @@ the tool's own entry file.
 
 ## Project
 
-The repository of 仙劍奇俠傳粉絲站, a fan site of 仙劍奇俠傳 (The Legend of Sword and Fairy,
-Softstar 1995), in `site/`: plain HTML and CSS in a Windows 95/98-era look, with no build step.
+The release repository of a native port of 仙劍奇俠傳 (The Legend of Sword and Fairy, Softstar
+1995) to macOS and iPadOS/iOS, and of its fan site 仙劍奇俠傳粉絲站. It holds no source code: only the README with its media, the changelog, the license and the website. The port is
+developed elsewhere; each release here is a tag with release notes and the packages: a DMG and an IPA
+for each edition of the game data (DOS, and the Taiwan Windows 95 CD).
 
-- Text is English; Chinese words are Traditional Chinese. The exception is the website in `site/`:
-  its pages are Traditional Chinese only.
+- Text is English; Chinese words are Traditional Chinese. No bilingual duplicates. The exception is
+  the website in `site/`: plain HTML and CSS in a Windows 95/98-era look, with no build step, its
+  pages in Traditional Chinese only.
 - The site links to no other website but this repository and loads nothing from other sites: no
   scripts, analytics or tracking (each page's Content-Security-Policy enforces it).
 - `.github/workflows/pages.yml` publishes `site/` to https://pal1.201284.xyz on each push to `main`

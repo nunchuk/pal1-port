@@ -9,3 +9,6 @@ __pycache__/
 # OS
 .DS_Store
 ._*
+
+# The README images' sources and captures (kept locally only)
+media/originals/
